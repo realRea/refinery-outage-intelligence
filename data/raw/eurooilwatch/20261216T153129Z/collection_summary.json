@@ -1,9 +1,0 @@
-{
-    "source": "EuroOilWatch",
-    "source_url": "https://eurooilwatch.com/refineries",
-    "collected_at_utc": "2026-12-16T15:31:30.602730+00:00",
-    "article_count": 1,
-    "html_file": "refinery_feed.html",
-    "html_sha256": "a5ea6eac255b2dae8fcfc8b19494b27ec6276412099f3b40195a0af65f622763",
-    "jsonl_file": "eurooilwatch_articles.jsonl"
-}
