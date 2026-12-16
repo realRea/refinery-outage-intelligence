@@ -1,0 +1,52 @@
+{
+    "collection_timestamp": "2026-12-16T16:19:26.407553+00:00",
+    "feeds_configured": 6,
+    "feeds_successful": 6,
+    "feeds_failed": 0,
+    "total_entries_before_deduplication": 149,
+    "unique_articles": 149,
+    "feed_results": [
+        {
+            "source": "gcaptain",
+            "feed_url": "https://gcaptain.com/feed/",
+            "status": "success",
+            "articles_found": 12,
+            "error": null
+        },
+        {
+            "source": "splash247",
+            "feed_url": "https://splash247.com/feed/",
+            "status": "success",
+            "articles_found": 10,
+            "error": null
+        },
+        {
+            "source": "maritime_executive",
+            "feed_url": "https://www.maritime-executive.com/articles.rss",
+            "status": "success",
+            "articles_found": 82,
+            "error": null
+        },
+        {
+            "source": "hellenic_shipping_news",
+            "feed_url": "https://www.hellenicshippingnews.com/feed/",
+            "status": "success",
+            "articles_found": 20,
+            "error": null
+        },
+        {
+            "source": "oilprice",
+            "feed_url": "https://oilprice.com/rss/main",
+            "status": "success",
+            "articles_found": 15,
+            "error": null
+        },
+        {
+            "source": "world_oil",
+            "feed_url": "https://www.worldoil.com/rss?feed=news",
+            "status": "success",
+            "articles_found": 10,
+            "error": null
+        }
+    ]
+}
